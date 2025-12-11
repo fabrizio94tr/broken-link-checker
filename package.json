@@ -1,0 +1,24 @@
+{
+    "name": "broken-link-checker",
+    "version": "1.0.0",
+    "description": "A Node.js tool to crawl a website and find broken links",
+    "main": "checker.js",
+    "type": "module",
+    "scripts": {
+        "start": "node checker.js"
+    },
+    "keywords": [
+        "seo",
+        "crawler",
+        "404",
+        "link-checker"
+    ],
+    "author": "Fabrizio Trivellini",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^1.6.0",
+        "cheerio": "^1.0.0-rc.12",
+        "chalk": "^5.3.0",
+        "commander": "^11.1.0"
+    }
+}
